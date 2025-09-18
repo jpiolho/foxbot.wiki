@@ -65,3 +65,7 @@ The following Lua standard libraries are available:
 * math
 * utf8
 * coroutine
+
+## Notes
+
+Out of the box, Lua offers variables and functions which means you can already make your scripts more complex and readable. However the plan is to eventually add more functions which will allow some more unusual maps to be waypointed or allow more fine-grained bot behavior tuning.
