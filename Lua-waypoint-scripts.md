@@ -41,6 +41,13 @@ end)
 
 ## Functions
 
+### OnMsg
+`OnMsg(message: string, callback: function)`
+
+Registers a `callback` function that will be called when the specified `message` occurs in-game.
+
+You can call this function multiple times for the same `message`. All the `callback` handlers will be added and executed in order.
+
 ### SetPoint
 `SetPoint(id: int, team_flag: int, available: bool)`
 
